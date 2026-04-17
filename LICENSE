@@ -1,0 +1,49 @@
+MIT License
+
+Copyright (c) 2026 investment-ad-compliance contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 추가 면책 (ADDITIONAL DISCLAIMER)
+
+본 소프트웨어는 한국금융투자협회(KOFIA)가 공개한 "투자광고 심사 매뉴얼 및 사례집" 및
+관련 법령·규정을 재구성한 교육·참고용 도구입니다.
+
+본 소프트웨어의 진단 결과는 금융투자협회 공식 심사 또는 준법감시인의 법적 검토를
+대체하지 않으며, 실제 투자광고 집행 전에는 반드시 소속 금융투자회사의 준법감시인
+승인 및 협회의 사전심사를 거쳐야 합니다.
+
+본 소프트웨어의 사용으로 인해 발생하는 어떠한 규제 제재, 법적 분쟁, 재산상 손실,
+평판 손상 등에 대하여 저작권자 및 기여자는 일체의 책임을 지지 않습니다.
+
+This software is an educational reference tool restructured from the publicly
+available "Investment Advertisement Review Manual and Case Collection" published
+by the Korea Financial Investment Association (KOFIA) and related laws and
+regulations.
+
+The results produced by this software do not constitute official KOFIA review
+or legal review by a compliance officer. Before running any actual investment
+advertisement, users MUST obtain approval from their company's compliance
+officer and, where required, KOFIA's prior review.
+
+The authors and contributors disclaim all liability for any regulatory
+sanctions, legal disputes, financial losses, or reputational harm arising
+from the use of this software.
